@@ -1,22 +1,28 @@
 {
-  "stream-l": "https://cdn.jsdelivr.net/gh/oyenganda/Nightworth@main/",
-  "stream-l": "https://cdn.jsdelivr.net/gh/oyenganda/Wellhouse@main/",
-  "stream-l": "https://cdn.jsdelivr.net/gh/oyenganda/Ravenot@main/",
-  "stream-l": "https://cdn.jsdelivr.net/gh/oyenganda/Blackstone@main/",
-  "stream-l": "https://cdn.jsdelivr.net/gh/oyenganda/Ashcotte@main/",
-  "stream-l": "https://cdn.jsdelivr.net/gh/sdvfzrssaaedaaaw/Fukuda@main/",
-  "stream-l": "https://cdn.jsdelivr.net/gh/sdvfzrssaaedaaaw/Chreios@main/",
-  "stream-l": "https://cdn.jsdelivr.net/gh/sdvfzrssaaedaaaw/Bervald@main/",
-  "stream-l": "https://cdn.jsdelivr.net/gh/sdvfzrssaaedaaaw/Thorfin@main/",
-  "stream-l": "https://cdn.jsdelivr.net/gh/sdvfzrssaaedaaaw/Amathus@main/",
-  "image": "https://winterbottom.t3.tigrisfiles.io/",
-  "image": "https://winterbottom.t3.tigrisfiles.io/",
-  "image": "https://cdn.jsdelivr.net/gh/sdvfzrssaaedaaaw/moon@main/",
-  "stream-h": "https://winterbottom.t3.tigrisfiles.io/",
-  "stream-h": "https://cdn.upfile.sh/",
-  "stream-h": "https://pomf2.lain.la/f/",
-  "stream-h": "https://trb.t3.tigrisfiles.io/",
-  "stream-h": "https://www.dropbox.com/",
-  "stream-h": "https://jrc1oa15v1.ufs.sh/f/",
-  "stream-h": "https://k0ypjq6t3x.ufs.sh/f/"
+  "stream-l": [
+    "https://cdn.jsdelivr.net/gh/oyenganda/Nightworth@main/",
+    "https://cdn.jsdelivr.net/gh/oyenganda/Wellhouse@main/",
+    "https://cdn.jsdelivr.net/gh/oyenganda/Ravenot@main/",
+    "https://cdn.jsdelivr.net/gh/oyenganda/Blackstone@main/",
+    "https://cdn.jsdelivr.net/gh/oyenganda/Ashcotte@main/",
+    "https://cdn.jsdelivr.net/gh/sdvfzrssaaedaaaw/Fukuda@main/",
+    "https://cdn.jsdelivr.net/gh/sdvfzrssaaedaaaw/Chreios@main/",
+    "https://cdn.jsdelivr.net/gh/sdvfzrssaaedaaaw/Bervald@main/",
+    "https://cdn.jsdelivr.net/gh/sdvfzrssaaedaaaw/Thorfin@main/",
+    "https://cdn.jsdelivr.net/gh/sdvfzrssaaedaaaw/Amathus@main/"
+  ],
+  "image": [
+    "https://winterbottom.t3.tigrisfiles.io/",
+    "https://winterbottom.t3.tigrisfiles.io/",
+    "https://cdn.jsdelivr.net/gh/sdvfzrssaaedaaaw/moon@main/"
+  ],
+  "stream-h": [
+    "https://winterbottom.t3.tigrisfiles.io/",
+    "https://cdn.upfile.sh/",
+    "https://pomf2.lain.la/f/",
+    "https://trb.t3.tigrisfiles.io/",
+    "https://www.dropbox.com/",
+    "https://jrc1oa15v1.ufs.sh/f/",
+    "https://k0ypjq6t3x.ufs.sh/f/"
+  ]
 }
