@@ -35,6 +35,21 @@
     "https://cdn.jsdelivr.net/gh/solidcove/richpine@main/",
     "https://cdn.jsdelivr.net/gh/solidcove/psychic-adventure@main/"
   ],
+  "walrus": [
+    "https://cdn.jsdelivr.net/gh/mayflymayfly/Spider@main/"
+  ],
+  "shrimp": [
+    "https://cdn.jsdelivr.net/gh/mayflymayfly/Minnow@main/"
+  ],
+  "koala": [
+    "https://cdn.jsdelivr.net/gh/mayflymayfly/Panda@main/"
+  ],
+  "falcon": [
+    "https://cdn.jsdelivr.net/gh/mayflymayfly/Lark@main/"
+  ],
+  "oyster": [
+    "https://cdn.jsdelivr.net/gh/mayflymayfly/Crow@main/"
+  ],
   "image": [
     "https://winterbottom.t3.tigrisfiles.io/",
     "https://cdn.jsdelivr.net/gh/sdvfzrssaaedaaaw/moon@main/",
