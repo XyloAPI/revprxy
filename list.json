@@ -132,6 +132,9 @@
   "stream-h-uf": [
     "https://cdn.upfile.sh/"
   ],
+  "grasshopper": [
+    "https://cdn.upfile.sh/"
+  ],
   "stream-h-db": [
     "https://www.dropbox.com/"
   ]
